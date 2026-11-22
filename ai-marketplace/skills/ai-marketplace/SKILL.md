@@ -1,6 +1,6 @@
 ---
 name: ai-marketplace
-description: 'Guides AI plugin marketplace development and source collaboration. Use for marketplace sources, plugins, distribution configuration, or source synchronization. Usage: $ai-marketplace:ai-marketplace develop|configure|sync <request>.'
+description: 'Guides AI plugin marketplace development, local compilation, repository configuration and source collaboration. Use for marketplace sources, plugins, local distributions, delivery configuration, or source synchronization. Usage: $ai-marketplace:ai-marketplace build|compile|configure|sync <request>.'
 ---
 
 # AI plugin marketplace
@@ -11,17 +11,24 @@ Classify the user's intent and dispatch to the right handler.
 
 ## Commands
 
-- `$ai-marketplace:ai-marketplace develop <request>` - Dispatch to `Develop`
+- `$ai-marketplace:ai-marketplace build <request>` - Dispatch to `Build`
+- `$ai-marketplace:ai-marketplace compile <request>` - Dispatch to `Compile`
 - `$ai-marketplace:ai-marketplace configure <request>` - Dispatch to `Configure`
 - `$ai-marketplace:ai-marketplace sync <request>` - Dispatch to `Sync`
 
 ## Workflows
 
-### Develop
+### Build
 
 Plan or implement marketplace sources, plugins, builder behavior or generated distributions.
 
 Follow the [marketplace planning guidance](../../codebase/on-plan.md) before planning and the [marketplace build guidance](../../codebase/on-build.md) before implementation.
+
+### Compile
+
+Compile Claude, Codex and Pi distributions from the current source working tree and validate the Pi result without committing, pushing or publishing.
+
+Follow the [marketplace local compilation workflow](workflows/compile/do.md).
 
 ### Configure
 
