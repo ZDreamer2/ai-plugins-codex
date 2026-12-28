@@ -1,0 +1,9 @@
+{
+	"name": "ai-sessions",
+	"version": "26.12.27164101",
+	"description": "Local multi-harness agent session indexing, analytics, and retrospectives",
+	"author": {
+		"name": "ZDreamer"
+	},
+	"skills": "./skills/"
+}
